@@ -337,7 +337,24 @@ def svg_overwrite(filename, age_data, commit_data, star_data, repo_data, contrib
     justify_format(root, 'loc_data', loc_data[2], 9)
     justify_format(root, 'loc_add', loc_data[0])
     justify_format(root, 'loc_del', loc_data[1], 7)
+    for leader_id in ('star_data_dots', 'follower_data_dots', 'loc_data_dots'):
+        align_stats_row(root, leader_id)
     tree.write(filename, encoding='utf-8', xml_declaration=True)
+
+
+def align_stats_row(root, leader_id):
+    """Keep the right edge of a stats row aligned with the 60-column heading."""
+    leader = root.find(f".//*[@id='{leader_id}']")
+    start = next(span for span in leader.itersiblings(preceding=True) if span.get('y'))
+    width = 0
+    for span in (start, *start.itersiblings()):
+        if span is not start and span.get('y'):
+            break
+        if span is not leader:
+            width += len(span.text or '')
+        width += len((span.tail or '').rstrip('\n'))
+    padding = max(0, 60 - width)
+    leader.text = ' ' + '.' * (padding - 2) + ' ' if padding > 2 else ('', ' ', '. ')[padding]
 
 
 def justify_format(root, element_id, new_text, length=0):
