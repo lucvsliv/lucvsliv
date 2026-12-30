@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="224" viewBox="0 0 720 224" role="img" aria-labelledby="title">
+  <title id="title">GitHub activity for lucvsliv</title>
+  <rect x="1" y="1" width="718" height="222" rx="16" fill="#0d1117" stroke="#30363d" />
+  <path d="M17 2h686a15 15 0 0 1 15 15v28H2V17A15 15 0 0 1 17 2Z" fill="#161b22" />
+  <path d="M2 45h716" stroke="#30363d" />
+  <circle cx="24" cy="24" r="4" fill="#f85149" />
+  <circle cx="40" cy="24" r="4" fill="#d29922" />
+  <circle cx="56" cy="24" r="4" fill="#3fb950" />
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="80" y="29" fill="#a8b3bf" font-size="13">github / profile</text>
+    <text x="26" y="88" fill="#7ee787" font-size="17">$ whoami</text>
+    <text x="26" y="121" fill="#f0f6fc" font-size="23" font-weight="bold">@lucvsliv</text>
+    <text x="26" y="172" fill="#a8b3bf" font-size="13">PUBLIC REPOSITORIES</text>
+    <text x="266" y="172" fill="#a8b3bf" font-size="13">STARS EARNED</text>
+    <text x="494" y="172" fill="#a8b3bf" font-size="13">FOLLOWERS</text>
+    <g fill="#f0f6fc" font-size="20">
+      <text id="repositories" x="26" y="200">9</text>
+      <text id="stars" x="266" y="200">2</text>
+      <text id="followers" x="494" y="200">1</text>
+    </g>
+  </g>
+</svg>
