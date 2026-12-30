@@ -27,14 +27,14 @@ text, tspan {white-space: pre;}
 <tspan x="15" y="170">        ;@##@@@#####x!!+x@@@@%</tspan>
 <tspan x="15" y="190">         %!:+**x*+!!;;!+*%*!x+,</tspan>
 <tspan x="15" y="210">        :;;.,:,::, ,:,:;:::;**x:</tspan>
-<tspan x="15" y="230">        :::,. . ...,;,...,:;+*+    ...</tspan>
-<tspan x="15" y="250">         ,::,....,,:!;..,:;!++.    ...</tspan>
-<tspan x="15" y="270">           :,....,,::,,,,:!!,.     ...</tspan>
-<tspan x="15" y="290">            :,.,:;;;!!:,:;!.       ...</tspan>
-<tspan x="15" y="310">            .:,,,,::;;::!+,        ...</tspan>
-<tspan x="15" y="330">             :;:,,,,:;!+++.         ..</tspan>
-<tspan x="15" y="350">          .,:,,:;!+++++!!!!,       ...</tspan>
-<tspan x="15" y="370">     .:!*%##:..,,,,:;;;;;;*@#x+;,.   .</tspan>
+<tspan x="15" y="230">        :::,. . ...,;,...,:;+*+</tspan>
+<tspan x="15" y="250">         ,::,....,,:!;..,:;!++.</tspan>
+<tspan x="15" y="270">           :,....,,::,,,,:!!,.</tspan>
+<tspan x="15" y="290">            :,.,:;;;!!:,:;!.</tspan>
+<tspan x="15" y="310">            .:,,,,::;;::!+,</tspan>
+<tspan x="15" y="330">             :;:,,,,:;!+++.</tspan>
+<tspan x="15" y="350">          .,:,,:;!+++++!!!!,</tspan>
+<tspan x="15" y="370">     .:!*%##:..,,,,:;;;;;;*@#x+;,.</tspan>
 <tspan x="15" y="390">:!*x%#@@@@##x;,.....,,,:;*#@@@@@#%x+!:</tspan>
 <tspan x="15" y="410">@@@@@#######@@%x+!!!!+*%#@@######@@@@#</tspan>
 <tspan x="15" y="430">##############@@@@@@@@@@##############</tspan>
@@ -55,7 +55,9 @@ text, tspan {white-space: pre;}
 <tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">TypeScript, Python, Java, Kotlin, Solidity</tspan>
 <tspan x="390" y="310">- Contact</tspan> -——————————————————————————————————————————————-—-
 <tspan x="390" y="330" class="cc">. </tspan>
-<tspan class="key">GitHub</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">github.com/lucvsliv</tspan>
+<tspan class="key">Email.Personal</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">yh6543210@gmail.com</tspan>
+<tspan x="390" y="350" class="cc">. </tspan>
+<tspan class="key">Email.Academic</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">yh6543210@g.skku.edu</tspan>
 <tspan x="390" y="450">- GitHub Stats</tspan> -—————————————————————————————————————————-—-
 <tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .... </tspan><tspan class="value" id="repo_data">10</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">20</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ............. </tspan><tspan class="value" id="star_data">2</tspan>
 <tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> ................... </tspan><tspan class="value" id="commit_data">652</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ......... </tspan><tspan class="value" id="follower_data">1</tspan>
